@@ -5,7 +5,7 @@ import java.util.Scanner;
 public class FamousQuotes {
     public static void main(String[] args) {
         boolean run = true;
-
+//
         while(run){
             try {
                 Scanner scannington = new Scanner(System.in);
